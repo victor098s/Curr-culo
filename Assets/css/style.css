@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Forum&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header {
+  background-color: #8daec3;
+  color: #fcf7d7;
+  text-align: center;
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+body {
+  background-color: #c5dfe0;
+}
+.Menu {
+  background-color: #8daec3;
+  justify-content: center;
+  display: flex;
+}
+.Menu ul {
+  margin: 0;
+  list-style: none;
+  display: flex;
+  padding: 0;
+}
+.Menu li {
+  text-align: center;
+}
+.Menu a {
+  display: block;
+  color: #fcf7d7;
+  text-decoration: none;
+  padding: 15px;
+  height: 50px;
+  transition: 1s;
+}
+.Menu a:hover {
+  background-color: #3b3f49;
+  color: #fcf7d7;
+}
+.headerf {
+  background-color: #96b0c0;
+  color: #fcf7d7;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  border-bottom: #fcf7d7 3px solid;
+  font-family: "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-family: "Forum", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.section {
+  background-color: #96b0c0;
+  text-align: center;
+  color: #fcf7d7;
+  border-bottom: #fcf7d7 3px solid;
+  margin-top: 10px;
+  border-radius: 20px;
+  padding: 5rem;
+  width: 1200px;
+  font-family: "Poiret One", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-family: "Forum", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+img {
+  border-radius: 20px;
+  display: flex;
+  margin: 0 auto;
+}
